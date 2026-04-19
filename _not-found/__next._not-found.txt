@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[41264,["/propozice-zepo-next/_next/static/chunks/0ns.usqnq-9ww.js","/propozice-zepo-next/_next/static/chunks/0vuhvidfm-_~n.js"],"default"]
+3:I[50873,["/propozice-zepo-next/_next/static/chunks/0ns.usqnq-9ww.js","/propozice-zepo-next/_next/static/chunks/0vuhvidfm-_~n.js"],"default"]
+4:[]
+0:{"rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W4","buildId":"k2BeQniwR_tf8MJPn1hvK"}
